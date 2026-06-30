@@ -43,7 +43,7 @@ Many PDFs contain useful business data, but pulling that information manually is
 
 ```bash
 pip install -r requirements.txt
-streamlit run pdf_ocr.py
+streamlit run ocr.py
 ```
 
 ## Example Use Cases
@@ -53,11 +53,6 @@ streamlit run pdf_ocr.py
 - Pull structured content from uploaded reports
 - Prototype document data extraction workflows
 
-## Project Description for GitHub
-
-Use this as the short repository description:
-
-**Extract text fields and tables from PDF documents using Streamlit, PyMuPDF, and Tabula.**
 
 ## Future Improvements
 
@@ -67,6 +62,3 @@ Use this as the short repository description:
 - Add OCR for scanned PDFs that do not contain embedded text
 - Improve document-type detection
 
-## License
-
-Add your preferred license before publishing if you want others to reuse the project.
